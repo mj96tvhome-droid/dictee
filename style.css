@@ -1,0 +1,128 @@
+:root {
+    --bg-color: #2e3440;
+    --card-bg: #3b4252;
+    --text-color: #eceff4;
+    --primary: #81a1c1;
+    --accent: #8fbcbb;
+    --success: #a3be8c;
+    --danger: #bf616a;
+    --input-bg: #4c566a;
+}
+
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+h1 { color: var(--accent); text-align: center; margin-bottom: 5px; }
+p { text-align: center; opacity: 0.8; margin-bottom: 25px; }
+
+.grid-cats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.cat-item {
+    background: var(--input-bg);
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: 0.3s transform, 0.2s background;
+    margin-bottom: 10px;
+}
+
+.btn:active { transform: scale(0.98); }
+.btn-primary { background: var(--primary); color: white; }
+.btn-accent { background: var(--accent); color: var(--bg-color); }
+.btn-success { background: var(--success); color: var(--bg-color); }
+.btn-danger-outline { background: transparent; border: 1.5px solid var(--danger); color: var(--danger); }
+
+input[type="text"] {
+    width: 100%;
+    padding: 18px;
+    background: var(--input-bg);
+    border: 2px solid transparent;
+    border-radius: 12px;
+    color: white;
+    font-size: 1.3rem;
+    text-align: center;
+    box-sizing: border-box;
+    transition: 0.3s;
+    margin-bottom: 10px;
+}
+
+input:focus { border-color: var(--accent); outline: none; }
+
+.word-card {
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.audio-btn {
+    background: var(--primary);
+    border: none;
+    font-size: 1.8rem;
+    padding: 10px 20px;
+    border-radius: 50%;
+    cursor: pointer;
+    color: white;
+}
+
+.progress-container { background: var(--input-bg); height: 8px; border-radius: 4px; overflow: hidden; margin: 15px 0; }
+.progress-bar { background: var(--accent); height: 100%; width: 0%; transition: 0.4s; }
+
+.navigation-controls { display: flex; gap: 10px; margin-top: 15px; }
+.btn-nav { background: #4c566a; font-size: 0.9rem; flex: 1; color: white; }
+
+.mistakes-section { margin-top: 40px; border-top: 1px solid #434c5e; padding-top: 20px; }
+.mistake-item {
+    background: rgba(191, 97, 106, 0.1);
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    animation: fadeIn 0.5s ease;
+}
+
+.quiz-nav-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.btn-icon { background: none; border: none; font-size: 1.5rem; cursor: pointer; }
+.badge { background: var(--accent); color: var(--bg-color); padding: 4px 12px; border-radius: 15px; font-size: 0.8rem; font-weight: bold; }
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+.shake { animation: shake 0.4s; border-color: var(--danger) !important; }
+@keyframes shake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-8px)} 75%{transform:translateX(8px)} }

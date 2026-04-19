@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>dictee</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Apprentissage - مدرب الإملاء</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <section id="homeScreen" class="screen">
+            <header>
+                <h1>مدرب الإملاء الفرنسي</h1>
+                <p>تعلم الكلمات بذكاء ومسؤولية</p>
+            </header>
+            
+            <div id="categoriesGrid" class="grid-cats"></div>
+            
+            <div class="main-actions">
+                <button id="startBtn" class="btn btn-primary">ابدأ الاختبار الشامل</button>
+                <button id="errorTestBtn" class="btn btn-accent">📝 مراجعة الأخطاء فقط</button>
+            </div>
+            <button id="clearLogBtn" class="btn btn-danger-outline">🗑️ مسح السجل</button>
+        </section>
+
+        <section id="quizScreen" class="screen" style="display:none;">
+            <div class="quiz-nav-top">
+                <button id="backToHome" class="btn-icon">🏠</button>
+                <div class="quiz-info">
+                    <span id="catLabel" class="badge">الفئة</span>
+                    <span id="counter" class="badge">0/0</span>
+                </div>
+            </div>
+            
+            <div class="progress-container">
+                <div id="progressBar" class="progress-bar"></div>
+            </div>
+
+            <div class="word-card">
+                <h2 id="arabicWord">الكلمة بالعربية</h2>
+                <button id="speakBtn" class="audio-btn" title="اسمع النطق">🔊</button>
+            </div>
+
+            <div class="input-group">
+                <input type="text" id="answerInput" placeholder="اكتب الإجابة هنا..." autocomplete="off" spellcheck="false">
+                <button id="checkBtn" class="btn btn-success">تحقق</button>
+            </div>
+
+            <div class="navigation-controls">
+                <button id="prevBtn" class="btn btn-nav">السابق</button>
+                <button id="nextBtn" class="btn btn-nav">التالي</button>
+            </div>
+        </section>
+
+        <section id="resultScreen" class="screen" style="display:none;">
+            <div class="result-card" style="text-align: center;">
+                <h2>أحسنت!</h2>
+                <div id="scoreDisplay" style="margin: 20px 0;"></div>
+                <button id="finalHomeBtn" class="btn btn-primary">العودة للرئيسية</button>
+            </div>
+        </section>
+
+        <div id="mistakesContainer" class="mistakes-section">
+            <h3 id="mistakesTitle">سجل الأخطاء السابقة</h3>
+            <div id="mistakesList"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
